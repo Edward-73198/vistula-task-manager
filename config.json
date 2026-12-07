@@ -1,1 +1,5 @@
-
+{
+  "supabaseUrl": "https://isojkkrzlxufjxuzbgdm.supabase.co",
+  "supabasePublishableKey": "sb_publishable_wR96R19-9UnHTZ0kQbLCVQ_udQfrxG3",
+  "tableName": "tasks"
+}
